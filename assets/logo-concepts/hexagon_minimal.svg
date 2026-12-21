@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- E3C logo concept: minimal hexagon (concept 6). Draft, 2026-12-21. -->
+
+<svg
+   width="120mm"
+   height="120mm"
+   viewBox="0 0 120 120"
+   version="1.1"
+   id="svg2"
+   sodipodi:docname="hexagon_minimal.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="namedview2"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.6699001"
+     inkscape:cx="66.171623"
+     inkscape:cy="215.58176"
+     inkscape:window-width="2560"
+     inkscape:window-height="1649"
+     inkscape:window-x="1080"
+     inkscape:window-y="30"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <title
+     id="title1">E3C logo concept: minimal hexagon</title>
+  <polygon
+     points="60.6,35 0,70 -60.6,35 -60.6,-35 0,-70 60.6,-35 "
+     fill="#f2eee9"
+     stroke-width="1.5"
+     id="polygon1"
+     transform="matrix(0.7857,0,0,0.7857,60,60)"
+     style="stroke:#444444;stroke-linecap:round;stroke-linejoin:round" />
+  <path
+     d="m 60,60 v 54.999 M 60,60 12.38658,32.5005 M 60,60 107.61342,32.5005"
+     fill="none"
+     stroke-width="1.17855"
+     id="path1"
+     style="stroke:#444444;stroke-linecap:round;stroke-linejoin:round" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 26.672072,40.666051 57.49113,23.074533"
+     id="path3" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 42.630545,49.79693 73.449603,32.205412"
+     id="path4" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 28.764182,78.654186 59.58324,96.245704"
+     id="path5" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 28.764182,58.4108 59.58324,76.002318"
+     id="path6" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 76.392821,81.489192 107.21188,63.897674"
+     id="path7" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 76.39282,78.692346 107.21188,61.100828"
+     id="path8" />
+  <path
+     style="fill:#1a1a1a;stroke:#000000;stroke-width:1.33479;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 76.379795,81.475474 76.31708,78.743719"
+     id="path10"
+     sodipodi:nodetypes="cc" />
+</svg>
