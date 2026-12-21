@@ -376,3 +376,40 @@ html .md-footer-meta.md-typeset a {
 .contact-form__status.is-error {
     color: #c62828;
 }
+
+/* Tabs inside the header: overrides/partials/header.html puts the tabs on
+   the same line as the logo and site name. Below 76.25em the theme hides
+   the tabs and the drawer menu takes over. */
+.md-header--inline-tabs .md-header__title {
+    flex-grow: 1;
+    min-width: 6rem;
+}
+.md-header--inline-tabs .md-tabs {
+    width: auto;
+    flex-shrink: 0;
+    overflow: visible;
+    background-color: transparent;
+    color: inherit;
+    border-bottom: none;
+    box-shadow: none;
+}
+[data-md-color-primary=black] .md-header--inline-tabs .md-tabs {
+    background-color: transparent;
+}
+.md-header--inline-tabs .md-tabs > .md-grid {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+.md-header--inline-tabs .md-tabs__list {
+    margin: 0;
+    white-space: nowrap;
+}
+.md-header--inline-tabs .md-tabs__item {
+    height: 2.4rem;
+    display: inline-flex;
+    align-items: center;
+}
+.md-header--inline-tabs .md-tabs__link {
+    margin-top: 0;
+}
