@@ -413,3 +413,23 @@ html .md-footer-meta.md-typeset a {
 .md-header--inline-tabs .md-tabs__link {
     margin-top: 0;
 }
+
+/* Logo right next to the site name, also on mobile (the theme hides it). */
+.md-header--inline-tabs .md-header__button.md-logo {
+    display: block;
+    margin-right: 0;
+    padding-right: 0.2rem;
+}
+[dir=ltr] .md-header--inline-tabs .md-header__title {
+    margin-left: 0.2rem;
+}
+/* Mobile: tighten the gap between the menu icon and the logo. */
+@media screen and (max-width: 76.234375em) {
+    .md-header--inline-tabs .md-header__button[for=__drawer] {
+        margin-right: 0;
+    }
+    .md-header--inline-tabs .md-header__button.md-logo {
+        margin-left: 0;
+        padding-left: 0.2rem;
+    }
+}
